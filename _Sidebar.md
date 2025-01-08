@@ -4,9 +4,11 @@
 
 
 - ## [Home](Home)
-- ## [Getting Started](Getting_Started)
-- ## [Development Resources](Development_Resources)
+- ## [Getting Started](Getting-Started)
+- ## [Development Resources](Development-Resources)
 - ## [Roadmap](Roadmap)
 - ## [FAQs](FAQs)
-- ## [Release Notes](Release_Notes)
-- ## [Contribute to the Wiki](Contribute_to_Wiki)
+- ## [Release Notes](Release-Notes)
+- ## [Contribute to the Wiki](Contribute-to-the-Wiki)
+
+
